@@ -1,8 +1,8 @@
 {
-  "timestamp": 1791376370,
-  "version": "26.2.2",
+  "timestamp": 1796346453,
+  "version": "26.3.3",
   "content": {
-    "en": "Thank you for using Orinav! This release brings new features and bug fixes to help you discover new places and navigate to them.\n- Improved navigation user interface with larger cards.\n- Incorporated built-in voice search.",
-    "zh-Hans": "感谢您使用奥里导航! 本次更新带来的新功能及问题修复有助于您探索新地点并更好地出行。\n- 使用更大的卡片改善导航用户界面。\n- 加入内置语音搜索。"
+    "en": "Thank you for using Orinav! This release brings new features and bug fixes to help you discover new places and navigate to them.\n- Improved system stability.",
+    "zh-Hans": "感谢您使用奥里导航! 本次更新带来的新功能及问题修复有助于您探索新地点并更好地出行。\n- 改善了系统稳定性。"
   }
 }
